@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>Basketball Counter</title>
+        <link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class="body">
+        <div class="everything">
+        <div class="counterlogic">
+        <div class="background">
+
+            <div class="home" >
+                <h1 class="person">HOME</h1>
+                <div class="counter-background" id="homebg">
+                    <div class="counter1" id="ctr1">0</div>
+                </div>
+
+                <div class="points-incrementer">
+                    <button class="one_h" onclick="one_h()" >+1</button>
+                    <button class="two_h"onclick="two_h()">+2</button>
+                    <button class="three_h"onclick="three_h()">+3</button>
+                </div>
+            </div>
+
+            <div class="guest">
+
+                <h1 class="person">GUEST</h1>
+                <div class="counter-background" id="guestbg">
+                <div class="counter2" id="ctr2">0</div>
+
+                </div>
+
+                <div class="points-incrementer">
+                    <button class="one_g"onclick="one_g()">+1</button>
+                    <button class="two_g"onclick="two_g()">+2</button>
+                    <button class="three_g"onclick="three_g()">+3</button>
+                </div>
+             
+                
+            </div>
+          
+        </div>
+        </div>
+
+       <div class="extrabuttons"></div>
+        <button class="newgame" id="reset" onclick="reset()">New Game</button>
+        </div>
+        <!-- <div class="footer"></div> -->
+       </div>
+        <script src="index.js"></script>
+        
+        
+    </body>
+</html>

@@ -1,0 +1,98 @@
+.background{
+    background-color: #1B244A;
+    width: 575px;
+    height:385px;
+    display:flex;
+    justify-content: space-around;
+    padding-bottom:70px;
+    margin-bottom:0px;
+    border-radius:5px 5px 0px 0px ;
+}
+.body{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.person{
+    font-family:Verdana;
+    color:#EEEE;
+}
+.counter-background{
+    width: 155px;
+    height:120px;
+    background-color:#080001;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius: 5px;
+
+}
+.counter1,.counter2{
+    /* height:117px;
+    width:120px; */
+    color:#F94F6D;
+    font-size:600%;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+}
+.points-incrementer{
+    width: 155px;
+    height:45px;
+    display: flex;
+    justify-content:space-between;
+    margin-top:26px
+}
+.one_h,.two_h,.three_h,.one_g,.two_g,.three_g{
+    color:#9AABD8;
+    font-family:"Cursed Timer ULiL",sans-serif;
+    font-size:18px;
+    border:solid #9AABD8;
+    width:35;
+    height:35;
+    padding:7px 5px;
+    border-radius:5px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    background-color: #1B244A;
+    cursor: pointer;
+}
+.home,.guest{
+    margin-top:68px;
+    text-align: center;
+}
+.one_h:hover,.two_h:hover,.three_h:hover,.one_g:hover,.two_g:hover,.three_g:hover{
+    box-shadow: 0px 0px 5px white;
+}
+/* .footer{
+    background-color:#1B244A;
+    width:155px;
+    height:50px;
+    display:block;
+} */
+
+ .newgame{
+    margin:0 auto;
+    width:575px;
+    color:#9AABD8;
+    font-family:"Cursed Timer ULiL",sans-serif;
+    font-size:18px;
+    border:solid #9AABD8;
+    
+    height:35;
+    padding:7px 5px;
+    border-radius:0px 0px 5px 5px;
+    background-color: #1B244A;
+    cursor: pointer;
+
+  
+}
+.everything{
+    display:flex;
+    flex-direction:column;
+     /* background-color: #1B244A; */
+     
+}
+
+.highlight{
+    box-shadow: 0px 0px 15px #FFD700;
+}
